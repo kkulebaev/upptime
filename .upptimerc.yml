@@ -1,24 +1,24 @@
 owner: kkulebaev
-repo: dazzle-status
+repo: upptime
 
 sites:
   # URL is kept in a repository secret so the public repo doesn't advertise it and burn the gateway's free quota
-  - name: RU gateway
+  - name: Dazzle - RU gateway
     url: $SECRET_SITE
     __dangerous__body_down_if_text_missing: Dazzle Detailing
-  - name: dazzle-detailing.space
+  - name: Dazzle - dazzle-detailing.space
     url: https://dazzle-detailing.space/
     __dangerous__body_down_if_text_missing: Dazzle Detailing
-  - name: Railway web
+  - name: Dazzle - Railway web
     url: https://detailing-admin.up.railway.app/
     __dangerous__body_down_if_text_missing: Dazzle Detailing
 
 status-website:
-  baseUrl: /dazzle-status
+  baseUrl: /upptime
   logoUrl: https://raw.githubusercontent.com/upptime/upptime.js.org/master/static/img/icon.svg
-  name: Dazzle Detailing Status
-  introTitle: "**Dazzle Detailing** status"
-  introMessage: Uptime monitoring for Dazzle Detailing services
+  name: Status
+  introTitle: "Status of my projects"
+  introMessage: Uptime monitoring powered by Upptime
   navbar:
     - title: Status
       href: /
