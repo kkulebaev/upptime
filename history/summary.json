@@ -5,16 +5,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "dazzle-ru-gateway",
     "status": "up",
-    "uptime": "99.19%",
+    "uptime": "99.24%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "99.19%",
-    "uptimeYear": "99.19%",
-    "time": 977,
-    "timeDay": 1026,
-    "timeWeek": 934,
-    "timeMonth": 977,
-    "timeYear": 977,
+    "uptimeMonth": "99.24%",
+    "uptimeYear": "99.24%",
+    "time": 975,
+    "timeDay": 944,
+    "timeWeek": 933,
+    "timeMonth": 975,
+    "timeYear": 975,
     "dailyMinutesDown": {
       "2026-12-09": 180
     }
@@ -30,11 +30,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 294,
-    "timeDay": 226,
-    "timeWeek": 318,
-    "timeMonth": 294,
-    "timeYear": 294,
+    "time": 295,
+    "timeDay": 322,
+    "timeWeek": 299,
+    "timeMonth": 295,
+    "timeYear": 295,
     "dailyMinutesDown": {}
   },
   {
@@ -48,11 +48,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 224,
-    "timeDay": 189,
-    "timeWeek": 224,
-    "timeMonth": 224,
-    "timeYear": 224,
+    "time": 228,
+    "timeDay": 306,
+    "timeWeek": 238,
+    "timeMonth": 228,
+    "timeYear": 228,
     "dailyMinutesDown": {}
   }
 ]
