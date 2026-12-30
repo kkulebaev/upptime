@@ -4,20 +4,21 @@
     "url": "$SECRET_SITE",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "dazzle-ru-gateway",
-    "status": "down",
-    "uptime": "98.54%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "96.76%",
-    "uptimeMonth": "98.54%",
-    "uptimeYear": "98.54%",
-    "time": 964,
-    "timeDay": 865,
-    "timeWeek": 938,
-    "timeMonth": 964,
-    "timeYear": 964,
+    "status": "up",
+    "uptime": "98.37%",
+    "uptimeDay": "95.67%",
+    "uptimeWeek": "96.14%",
+    "uptimeMonth": "98.37%",
+    "uptimeYear": "98.37%",
+    "time": 960,
+    "timeDay": 857,
+    "timeWeek": 928,
+    "timeMonth": 960,
+    "timeYear": 960,
     "dailyMinutesDown": {
       "2026-12-09": 180,
-      "2026-12-25": 326
+      "2026-12-25": 326,
+      "2026-12-30": 62
     }
   },
   {
